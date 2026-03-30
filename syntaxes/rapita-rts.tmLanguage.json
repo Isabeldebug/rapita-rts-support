@@ -1,0 +1,40 @@
+{
+  "$schema": "https://raw.githubusercontent.com/martinring/tmlanguage/master/tmlanguage.json",
+  "name": "Rapita RTS",
+  "scopeName": "source.rapita-rts",
+  "patterns": [
+    { "include": "#rts-block-comment" },
+    { "include": "#rts-line-comment" },
+    { "include": "#embedded-c" }
+  ],
+  "repository": {
+    "rts-line-comment": {
+      "patterns": [
+        {
+          "name": "comment.line.double-dash.rapita-rts",
+          "match": "^\\s*--.*$"
+        }
+      ]
+    },
+
+    "rts-block-comment": {
+      "name": "comment.block.banner.rapita-rts",
+      "begin": "^\\s*/=--\\s*$",
+      "end": "^\\s*--=/\\s*$",
+      "patterns": [
+        {
+          "match": "^.*",
+          "name": "comment.block.banner.rapita-rts"
+        }
+      ]
+    },
+
+    "embedded-c": {
+      "patterns": [
+        {
+          "include": "source.c"
+        }
+      ]
+    }
+  }
+}

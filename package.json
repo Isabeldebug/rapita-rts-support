@@ -1,0 +1,40 @@
+{
+  "repository": {
+  "type": "git",
+  "url": "https://your-repo-url"
+  },
+"license": "MIT"
+  "name": "rapita-rts-support",
+  "displayName": "Rapita RTS Support",
+  "description": "Syntax highlighting and comment support for Rapita .rts files in Visual Studio Code.",
+  "version": "0.0.1",
+  "publisher": "iill",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Programming Languages"
+  ],
+  "contributes": {
+    "languages": [
+      {
+        "id": "rapita-rts",
+        "aliases": [
+          "Rapita RTS",
+          "rts"
+        ],
+        "extensions": [
+          ".rts"
+        ],
+        "configuration": "./language-configuration.json"
+      }
+    ],
+    "grammars": [
+      {
+        "language": "rapita-rts",
+        "scopeName": "source.rapita-rts",
+        "path": "./syntaxes/rapita-rts.tmLanguage.json"
+      }
+    ]
+  }
+}
